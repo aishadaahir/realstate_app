@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "224401749173",
+    "project_id": "realstate-e843e",
+    "storage_bucket": "realstate-e843e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:224401749173:android:17a46d52cac83351c13afc",
+        "android_client_info": {
+          "package_name": "com.example.realstate_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAh1cJ1UWu1FRdLG83rIFchXmLxWn_mmko"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
